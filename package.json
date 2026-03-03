@@ -1,0 +1,9 @@
+{
+  "name": "my-pi-skills",
+  "version": "0.1.0",
+  "description": "Custom pi agent skills",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
